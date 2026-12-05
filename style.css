@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: #202124;
+  font-size: 14px;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+}
+
+.sign-in-btn {
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  font-size: 80px;
+  font-weight: bold;
+  letter-spacing: -3px;
+  margin-bottom: 25px;
+}
+
+.blue {
+  color: #4285F4;
+}
+
+.red {
+  color: #EA4335;
+}
+
+.yellow {
+  color: #FBBC05;
+}
+
+.green {
+  color: #34A853;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.search-box {
+  width: 90%;
+  max-width: 550px;
+  height: 44px;
+  padding: 0 20px;
+  font-size: 16px;
+  border: 1px solid #dfe1e5;
+  border-radius: 24px;
+  outline: none;
+}
+
+.search-box:hover,
+.search-box:focus {
+  box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+}
+
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 12px;
+}
+
+.buttons button {
+  background-color: #f8f9fa;
+  border: 1px solid #f8f9fa;
+  padding: 10px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #3c4043;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  border: 1px solid #dadce0;
+}
+
+footer {
+  background-color: #f2f2f2;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+}
+
+footer a {
+  color: #70757a;
+}
+
+.footer-left,
+.footer-right {
+  display: flex;
+  gap: 20px;
+}
